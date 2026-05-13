@@ -2,7 +2,7 @@
 
 A time-series forecasting application that predicts Ghana's key macroeconomic indicators (Inflation, Exchange Rate, GDP Growth, Policy Rate) using **Holt-Winters Exponential Smoothing** and **Polynomial Trend** models, with an interactive Flask dashboard showing forecasts, confidence intervals, and model performance metrics.
 
-**Live Demo:** [your-app.onrender.com](#) &nbsp;|&nbsp; **Portfolio:** [linkedin.com/in/bernardasibu](https://linkedin.com/in/bernardasibu)
+**Live Demo:** [your-app.onrender.com](#) &nbsp;|&nbsp; **Portfolio:** [linkedin.com/in/asibubernard](https://linkedin.com/in/asibubernard)
 
 ---
 
